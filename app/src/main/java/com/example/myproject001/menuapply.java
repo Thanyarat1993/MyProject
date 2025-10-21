@@ -20,5 +20,5 @@ public class menuapply extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-    }
+    }//ขึ้นแสดงว่าใครยื่นมา**ไม่ต้องถึงส่วนนี้เพราะไม่น่าจะทำทัน
 }
