@@ -1,0 +1,8 @@
+<TextView android:id="@+id/my_textview"... />
+
+<Button android:id="@+id/my_button"... />
+
+<androidx.constraintlayout.helper.widget.Layer android:id="@+id/layer" android:layout_width="wrap_content"
+android:layout_height="wrap_content" app:constraint_referenced_ids="my_textview,my_button"
+app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        

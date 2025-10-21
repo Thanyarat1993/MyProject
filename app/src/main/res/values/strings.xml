@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">My Project001</string>
+    <string name="password">password</string>
+    <string name="login">Login</string>
+    <string name="user">User</string>
+    <string name="username">User</string>
 </resources>

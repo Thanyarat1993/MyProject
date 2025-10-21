@@ -20,5 +20,5 @@ public class menuEstablishment extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-    }
+    }//ตัวที่อาจารฺญกรอกสหกิจมาแล้วจะมาขึนตรงนี้**ไม่ต้องทำุปุ่มกดสมัครนะ แค่ดูได้ก็พอเหมือนที่อาจาร์ยบอกว่าเอาแค่ที่ดูได้พอ
 }
